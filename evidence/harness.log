@@ -1,0 +1,21 @@
+case=zero-loan-id result=temINVALID expected=temINVALID status=PASS
+case=two-flags result=temINVALID_FLAG expected=temINVALID_FLAG status=PASS
+case=one-flag-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=default-terminal result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=impair-twice result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=unimpair-unimpaired result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=fully-paid result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=default-too-soon result=tecTOO_SOON expected=tecTOO_SOON status=PASS
+case=default-after-grace result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=impair-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=unimpair-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=not-broker-owner result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=account-deletion-loan-gone result=tecNO_ENTRY expected=tecNO_ENTRY status=PASS
+case=resource-exhaustion-1000-manages result=1000 expected=1000 status=PASS
+case=resource-exhaustion-fee-bound result=50 expected=50 status=PASS
+case=manifest-report.md result=ae2155e5db1c581c8453eb45ba0c6d9ac8f39e6b1868710a6f94d1392da76822 expected=ae2155e5db1c581c8453eb45ba0c6d9ac8f39e6b1868710a6f94d1392da76822 status=PASS
+case=manifest-README.md result=5a3c2fc310801934cbe74e3b862445c5b6c91b2b08e88a73f960e4f6554378bb expected=5a3c2fc310801934cbe74e3b862445c5b6c91b2b08e88a73f960e4f6554378bb status=PASS
+case=manifest-tamper-detected result=True expected=True status=PASS
+manifest-tamper recorded=ae2155e5db1c581c8453eb45ba0c6d9ac8f39e6b1868710a6f94d1392da76822 actual=3d6ba1498c9c47a1c952a74d1af399e81152b04a427ed84a0c456eb92e990a22
+cases=18 passed=18
+harness=PASS
